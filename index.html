@@ -1,111 +1,291 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Static Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pankaj DevOps Portfolio</title>
 
-    <style>
-        body{
-            font-family: Arial, sans-serif;
-            margin:0;
-            background:#f4f4f4;
-        }
+<style>
 
-        header{
-            background:#333;
-            color:white;
-            padding:20px;
-            text-align:center;
-        }
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-        nav{
-            background:#555;
-            padding:10px;
-            text-align:center;
-        }
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
 
-        nav a{
-            color:white;
-            margin:0 15px;
-            text-decoration:none;
-            font-weight:bold;
-        }
+/* HEADER */
 
-        nav a:hover{
-            color:yellow;
-        }
+header{
+    background:#1f2937;
+    color:white;
+    padding:40px;
+    text-align:center;
+}
 
-        .container{
-            padding:30px;
-            text-align:center;
-        }
+/* NAVBAR */
 
-        .cards{
-            display:flex;
-            justify-content:center;
-            gap:20px;
-            flex-wrap:wrap;
-        }
+nav{
+    background:#374151;
+    padding:12px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
 
-        .card{
-            background:white;
-            padding:20px;
-            width:250px;
-            border-radius:8px;
-            box-shadow:0 0 10px rgba(0,0,0,0.2);
-        }
+nav a{
+    color:white;
+    margin:0 20px;
+    text-decoration:none;
+    font-weight:bold;
+}
 
-        footer{
-            background:#333;
-            color:white;
-            text-align:center;
-            padding:15px;
-            margin-top:30px;
-        }
-    </style>
+nav a:hover{
+    color:#facc15;
+}
+
+/* HERO */
+
+.hero{
+    height:350px;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1555949963-aa79dcee981c");
+    background-size:cover;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    background:#facc15;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* SECTION */
+
+.container{
+    padding:50px;
+    text-align:center;
+}
+
+/* CARDS */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:260px;
+    border-radius:8px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* ABOUT */
+
+.about{
+    background:white;
+    padding:40px;
+    margin:40px;
+    border-radius:8px;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:40px;
+}
+
+input, textarea{
+    width:300px;
+    padding:10px;
+    margin:10px;
+}
+
+button.submit{
+    padding:10px 20px;
+    background:#1f2937;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* SCROLL BUTTON */
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    padding:10px;
+    background:#facc15;
+    border:none;
+    cursor:pointer;
+    display:none;
+}
+
+</style>
 </head>
 
 <body>
 
 <header>
-    <h1>My Website</h1>
-    <p>Welcome to my static HTML website</p>
+<h1>Pankaj Sharma</h1>
+<p>Linux | AWS | DevOps Enthusiast</p>
 </header>
 
 <nav>
-    <a href="#">Home</a>
-    <a href="#">About</a>
-    <a href="#">Services</a>
-    <a href="#">Contact</a>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
 </nav>
 
-<div class="container">
-    <h2>Our Services</h2>
+<!-- HERO -->
 
-    <div class="cards">
+<section class="hero" id="home">
+<h1>Welcome to My DevOps Portfolio</h1>
+<p>Automation | Cloud | Infrastructure</p>
+<button onclick="scrollToServices()">Explore Services</button>
+</section>
 
-        <div class="card">
-            <h3>Web Development</h3>
-            <p>We create responsive and modern websites.</p>
-        </div>
+<!-- SERVICES -->
 
-        <div class="card">
-            <h3>Cloud Services</h3>
-            <p>AWS deployment and cloud infrastructure setup.</p>
-        </div>
+<section class="container" id="services">
 
-        <div class="card">
-            <h3>DevOps</h3>
-            <p>CI/CD pipelines, Docker, Kubernetes automation.</p>
-        </div>
+<h2>My Services</h2>
 
-    </div>
+<div class="cards">
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Modern responsive websites using HTML, CSS, and JavaScript.</p>
 </div>
 
+<div class="card">
+<h3>AWS Cloud</h3>
+<p>Deploy and manage infrastructure on AWS EC2, S3 and VPC.</p>
+</div>
+
+<div class="card">
+<h3>DevOps Automation</h3>
+<p>CI/CD pipelines, Docker containers and automation.</p>
+</div>
+
+<div class="card">
+<h3>Linux Administration</h3>
+<p>Server monitoring, troubleshooting and automation.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+<h2>About Me</h2>
+<p>
+I am an Application Support Engineer with experience in Linux production
+environments and AWS cloud infrastructure. I am currently learning DevOps
+tools like Docker, Ansible and CI/CD automation.
+</p>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2>Contact Me</h2>
+
+<form onsubmit="submitForm(event)">
+
+<input type="text" placeholder="Your Name" required><br>
+<input type="email" placeholder="Your Email" required><br>
+
+<textarea placeholder="Your Message"></textarea><br>
+
+<button class="submit">Send Message</button>
+
+</form>
+
+</section>
+
 <footer>
-    <p>© 2026 My Website | All Rights Reserved</p>
+<p>© 2026 Pankaj Sharma | DevOps Portfolio</p>
 </footer>
+
+<button onclick="topFunction()" id="topBtn">↑ Top</button>
+
+<script>
+
+/* scroll to services */
+
+function scrollToServices(){
+document.getElementById("services").scrollIntoView({
+behavior:"smooth"
+});
+}
+
+/* contact form */
+
+function submitForm(event){
+event.preventDefault();
+alert("Message sent successfully!");
+}
+
+/* scroll button */
+
+let topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+if(document.body.scrollTop>200 || document.documentElement.scrollTop>200){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+}
+
+function topFunction(){
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+}
+
+</script>
 
 </body>
 </html>
